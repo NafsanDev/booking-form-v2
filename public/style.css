@@ -1,0 +1,220 @@
+.bf-wrap {
+    padding: 20px 20px 20px 20px;
+    border-radius: 4px;
+    box-shadow: 0px 20px 50px 0px rgba(0, 0, 0, 0.15);
+    background-color: rgba(255, 255, 255, 0.8);
+}
+.radio-label{
+    margin-right: 20px;
+    font-size: 16px;
+}
+.radio-label input{
+    margin-right: 4px;
+}
+.input-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+}
+.input-wrap {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.input-wrap .col-left {
+    width: 52%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+}
+.input-wrap .col-center {
+    width: 30%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-end;
+}
+.input-wrap .col-right {
+    width: 18%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+.radio-wrap{
+    margin-bottom: 10px;
+}
+.input-wrap .form-fields {
+    position: relative;
+    width: 45%;
+}
+.input-wrap label{
+    margin-left: 3px;
+    font-size: 15px;
+}
+.input-wrap .form-fields svg {
+    position: absolute;
+    left: 5px;
+    top: 67%;
+    transform: translateY(-50%);
+    width: 16px;
+    height: 16px;
+    pointer-events: none;
+}
+.input-wrap .form-fields input {
+    width: 100%;
+    padding: 10px 40px 10px 25px;
+    border: 1px solid #ddd;
+    border-radius: 0;
+    font-size: 16px;
+	letter-spacing: 1px;
+    background: #f0f0f0;
+}
+input#origin{border-radius: 0 5px 5px 0;}
+.input-wrap input:focus,
+.input-wrap input:visited{border: none;}
+#field_swap {
+    display: block;
+    height: 46px;
+    padding: 5px 15px;
+    text-align: center;
+    background: #ed0020;
+    cursor: pointer;
+}
+#field_swap:hover{background: #00008b}
+#field_swap svg {
+    height: 18px;
+    fill: #FFF;
+    vertical-align: middle;
+}
+.input-wrap .form-date input[type="date"]::-webkit-calendar-picker-indicator {
+    display: none;
+}
+.input-wrap .form-date {
+    position: relative;
+    width: 100%;
+}
+.input-wrap .form-date input[type="date"] {
+    width: 100%;
+    padding: 10px 10px 10px 40px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    appearance: none;
+	letter-spacing: 1px;
+    background: #f0f0f0;
+}
+.input-wrap .form-date svg {
+    position: absolute;
+    left: 10px;
+    top: 67%;
+    transform: translateY(-50%);
+    color: #ed0020;;
+    pointer-events: none;
+}
+.input-wrap .form-date svg {
+    pointer-events: auto;
+    cursor: pointer;
+}
+#bf-return{
+    display: none;
+    margin-left: 4px;
+}
+.form-count{
+    width: 80px !important;
+}
+#people-count{
+    padding: 10px 0 10px 10px;
+}
+.input-wrap #submit {
+    height: 46px;
+    margin-left: 4px;
+    font-size: 16px;
+    background-color: #ed0020;
+    color: #FFF;
+    border: none;
+    border-radius: 3px;
+	font-weight: 600;
+	letter-spacing: 1px;
+    cursor: pointer;
+}
+.input-wrap #submit:hover{
+    background-color: #00008b;
+}
+.input-wrap svg{
+    fill: #ed0020;
+    width: 18px;
+}
+ul.city-list {
+    display: none;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: white;
+    min-width: 320px;
+    max-height: max(40vh,300px);
+    position: absolute;
+    left: 0;
+    z-index: 9999;
+    overflow: hidden;
+    overflow-y: visible;
+    transition: transform .3s;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 25%), 0 19px 38px 0 rgb(0 0 0 / 30%);
+}
+.city-list h3 {
+    color: #333;
+    margin: 0;
+    padding: 10px 0 10px 10px;
+    font-size: 17px;
+    font-weight: 600;
+    border-bottom: 1px solid #eaeaea;
+}
+.city-list li {
+    color: #333;
+    padding: 8px 10px;
+    font-size: 16px;
+    font-weight: 500;
+	  letter-spacing: 1px;
+    border-bottom: 1px solid #eaeaea;
+    cursor: pointer;
+}
+.city-list li:hover{background:#f0f0f0}
+.is-invalid {
+    border: 1px solid red !important;  
+}
+
+@media only screen and (max-width: 768px) {
+    .input-wrap{
+        flex-direction: column;
+        align-items: start;
+    }
+	.input-wrap .col-left {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    .input-wrap .col-center {
+        width: 100%;
+        justify-content: flex-start;
+        margin-bottom: 15px;
+    }
+    .input-wrap .col-right {
+        width: 100%;
+        justify-content: flex-start;
+    }
+    .input-wrap .form-fields{
+        width: 100%;
+    }
+    .input-wrap .form-date {
+        width: 100%;
+    }
+    .form-count {
+        width: 30% !important;
+    }
+	.input-wrap #submit{width: 80%;}
+    #DestinationResults{
+        right: 0;
+        left: auto;
+    }
+}
